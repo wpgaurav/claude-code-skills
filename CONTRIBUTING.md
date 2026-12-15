@@ -21,4 +21,4 @@ Avoid rules based only on taste, and avoid declaring a word bad in every context
 
 ## Licensing
 
-`stop-slop`, `slop-detector`, and the repository scaffolding are MIT. The five impeccable-derived skills (`clarify`, `distill`, `quieter`, `polish`, `harden`) are Apache-2.0, and `red-pen` is redistributed from Rich Tabor without a license grant. Contributions to a folder are licensed under that folder's license. See [NOTICE.md](./NOTICE.md).
+`stop-slop`, `slop-detector`, and the repository scaffolding are MIT. The five impeccable-derived skills (`clarify`, `distill`, `quieter`, `polish`, `harden`) are Apache-2.0. Contributions to a folder are licensed under that folder's license. See [NOTICE.md](./NOTICE.md).
