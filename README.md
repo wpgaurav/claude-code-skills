@@ -12,7 +12,6 @@ Each folder is a self-contained skill: a `SKILL.md` with instructions, plus refe
 |---|---|---|---|
 | [stop-slop](./stop-slop) | Removes predictable AI writing patterns without flattening the writer's voice: Hardik's five drafting rules, a four-tier severity model, four more rules against production narration and fake human texture, and a list of plain words it refuses to ban. | Based on [Hardik Pandya's stop-slop](https://github.com/hardikpandya/stop-slop), extended by Gaurav Tiwari | MIT |
 | [slop-detector](./slop-detector) | Scores a draft or page against a four-tier severity model. Exact production narration fails outright, rhetorical scaffolds warn when repeated, lexical tells become review prompts, and document-level patterns are diagnosed. Ships a scanner, a caption linter, and regression tests. | Gaurav Tiwari | MIT |
-| [red-pen](./red-pen) | Strict line editor built on Orwell's "Politics and the English Language" and Butterick's *Practical Typography*. Returns marked-up issues with a reason per change. | [Rich Tabor](https://github.com/richtabor/agent-skills) | See [NOTICE.md](./NOTICE.md) |
 | [clarify](./clarify) | Rewrites UX copy: button labels, error messages, helper text, empty states. Says what happened, what to do next, and cuts the rest. | Adapted from [impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 |
 | [distill](./distill) | Strips a design to its essence. The default mode of a model doing UI is to add; this skill subtracts. | Adapted from impeccable | Apache-2.0 |
 | [quieter](./quieter) | Tones down loud designs without flattening them: lower saturation, looser spacing, lighter weight. | Adapted from impeccable | Apache-2.0 |
@@ -38,7 +37,7 @@ Set `SKILLS_INSTALL_DIR` to install somewhere else. The installer copies folders
 
 ```bash
 git clone https://github.com/wpgaurav/claude-code-skills ~/claude-code-skills
-for s in stop-slop slop-detector red-pen clarify distill quieter polish harden; do
+for s in stop-slop slop-detector clarify distill quieter polish harden; do
   ln -s ~/claude-code-skills/$s ~/.claude/skills/$s
 done
 ```
@@ -112,4 +111,4 @@ A star is welcome, and when you find an AI tell the detector misses, a pull requ
 
 ## License and attribution
 
-`slop-detector` and the repository scaffolding are MIT ([LICENSE](./LICENSE)). `stop-slop` is MIT under two copyright lines, Hardik Pandya's original and Gaurav Tiwari's additions ([stop-slop/LICENSE](./stop-slop/LICENSE)). The five impeccable-derived skills are Apache-2.0 ([LICENSE-APACHE-2.0](./LICENSE-APACHE-2.0)). `red-pen` is Rich Tabor's work, redistributed with attribution and without a license grant. Details in [NOTICE.md](./NOTICE.md).
+`slop-detector` and the repository scaffolding are MIT ([LICENSE](./LICENSE)). `stop-slop` is MIT under two copyright lines, Hardik Pandya's original and Gaurav Tiwari's additions ([stop-slop/LICENSE](./stop-slop/LICENSE)). The five impeccable-derived skills are Apache-2.0 ([LICENSE-APACHE-2.0](./LICENSE-APACHE-2.0)). Details in [NOTICE.md](./NOTICE.md).

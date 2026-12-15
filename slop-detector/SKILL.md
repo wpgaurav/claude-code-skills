@@ -78,7 +78,7 @@ Lead with the verdict. If nothing actionable is present, say so in one line.
 
 - It does not fact-check. A clean score says nothing about whether a price, version, or quote is true.
 - It does not detect authorship. Humans write slop too, and the tells are evidence to inspect, not proof a model wrote the text.
-- It does not rewrite. Pair it with `stop-slop` for drafting rules and `red-pen` for a line edit.
+- It does not rewrite. Pair it with `stop-slop` for drafting rules, and with Rich Tabor's red-pen (`npx skills add richtabor/agent-skills`) for a line edit.
 - It does not reward roughness. Fragments, typos, and performed asides are tells of their own (see ai-tells.md, Authorial Intention Tells).
 
 ## Regression tests

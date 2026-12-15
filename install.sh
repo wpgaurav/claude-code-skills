@@ -2,7 +2,7 @@
 # Install one or more skills from this repository into an agent's skills directory.
 #
 #   ./install.sh claude                     # all skills -> ~/.claude/skills/
-#   ./install.sh claude stop-slop red-pen   # only these
+#   ./install.sh claude stop-slop polish    # only these
 #   ./install.sh codex                      # ~/.codex/skills/
 #   ./install.sh cursor                     # ~/.cursor/skills/
 #

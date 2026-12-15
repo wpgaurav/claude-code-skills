@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0 - 2026-12-15
+
+### Removed
+
+- `red-pen`: Rich Tabor's upstream repository publishes no license, so this repository no longer redistributes it. Install it from the source with `npx skills add richtabor/agent-skills`.
+
 ## 1.2.0 - 2026-10-24
 
 ### Fixed
